@@ -64,6 +64,15 @@
     border: 10px solid var(--snow); box-shadow: 0 16px 0 rgba(0,0,0,.3);
   }
   img.tall { max-height: 720px; }
+  /* image slides: narrow text column, image as large as the frame allows */
+  .row { gap: 44px; }
+  .row .col { flex: 0 0 480px; gap: 26px; }
+  .row h2 { font-size: 68px; }
+  .row .lead { font-size: 36px; }
+  .row .tag { font-size: 30px; padding: 8px 24px; }
+  .row img.pic { max-width: 830px; max-height: 700px; flex: 0 1 auto; }
+  .row img.tall { max-height: 700px; }
+  .slide:has(.row) { padding: 70px 84px; }
   .deco { position: absolute; font-size: 90px; opacity: .9; }
   /* snow */
   .flake {
@@ -165,7 +174,7 @@
       <div class="col">
         <div class="kicker">作ったもの ③</div>
         <h2>AI だけで<br>動く会社</h2>
-        <div class="lead">部門の AI と司令塔の AI。<br>RPG のギルドの画面で眺める</div>
+        <div class="lead">部門の AI と<br>司令塔の AI。<br>RPG のギルド風に眺める</div>
       </div>
       <img class="pic" src="img/guild-demo.jpg" alt="conect guild の画面（デモモード、架空のデータ）">
     </div>
@@ -177,7 +186,7 @@
       <div class="col">
         <div class="kicker">書く・広げる</div>
         <h2>本と<br>AIドヤナイト</h2>
-        <div class="lead">📚 名言シリーズを Kindle 本に<br>　（年内に出版予定）<br>🍺 ノンプロ研で AIドヤナイト</div>
+        <div class="lead">📚 名言シリーズを<br>　 Kindle 本に<br>　（年内に出版予定）<br>🍺 AIドヤナイト</div>
       </div>
       <img class="pic" src="img/award-and-book.jpg" alt="本を手に笑う男性の絵">
     </div>
