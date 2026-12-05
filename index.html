@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AIエージェントで生活が変わった1年の話</title>
+<style>
+  :root {
+    --green: #0f3d2e;
+    --green2: #165c43;
+    --red: #c8102e;
+    --gold: #f2c94c;
+    --snow: #fdfaf3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; background: #071f17; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color: var(--snow);
+  }
+  #stage {
+    position: absolute; left: 50%; top: 50%;
+    width: 1600px; height: 900px;
+    transform-origin: center center;
+  }
+  .slide {
+    position: absolute; inset: 0;
+    display: none;
+    background: radial-gradient(ellipse at 50% 30%, var(--green2) 0%, var(--green) 60%, #08261c 100%);
+    border: 14px solid var(--red);
+    outline: 6px dashed var(--gold);
+    outline-offset: -26px;
+    padding: 80px 110px;
+    overflow: hidden;
+  }
+  .slide.active { display: flex; }
+  .slide .num {
+    position: absolute; right: 50px; bottom: 34px;
+    font-size: 26px; color: var(--gold); opacity: .8;
+  }
+  .col { display: flex; flex-direction: column; justify-content: center; gap: 36px; flex: 1; }
+  .row { display: flex; align-items: center; gap: 70px; width: 100%; }
+  .center { align-items: center; text-align: center; }
+  .kicker { font-size: 40px; color: var(--gold); letter-spacing: .08em; }
+  h1 { font-size: 92px; line-height: 1.25; text-shadow: 0 6px 0 rgba(0,0,0,.35); }
+  h2 { font-size: 80px; line-height: 1.25; text-shadow: 0 6px 0 rgba(0,0,0,.35); }
+  .lead { font-size: 46px; line-height: 1.6; }
+  .big {
+    font-size: 300px; font-weight: 800; color: var(--gold); line-height: 1;
+    text-shadow: 0 10px 0 var(--red);
+  }
+  .tag {
+    display: inline-block; background: var(--red); color: var(--snow);
+    padding: 10px 30px; border-radius: 999px; font-size: 38px;
+  }
+  .gift {
+    display: inline-block; background: var(--snow); color: var(--green);
+    padding: 14px 40px; border-radius: 18px; font-size: 44px; font-weight: 700;
+    box-shadow: 0 8px 0 var(--red);
+  }
+  img.pic {
+    max-height: 600px; max-width: 560px; border-radius: 24px;
+    border: 10px solid var(--snow); box-shadow: 0 16px 0 rgba(0,0,0,.3);
+  }
+  img.tall { max-height: 720px; }
+  .deco { position: absolute; font-size: 90px; opacity: .9; }
+  /* snow */
+  .flake {
+    position: absolute; top: -20px; color: #fff; opacity: .8;
+    animation: fall linear infinite; pointer-events: none;
+  }
+  @keyframes fall { to { transform: translateY(960px) rotate(360deg); } }
+  #hint {
+    position: fixed; left: 12px; bottom: 8px; font-size: 13px; color: #9fb8ad; opacity: .6;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- 1 -->
+  <section class="slide">
+    <div class="col center">
+      <div class="kicker">ノンプロ研 年末 BT 大会 2026 in 福岡</div>
+      <h1>AIエージェントで<br>生活が変わった1年の話</h1>
+      <div class="lead">ヤマグチ（コネクト合同会社）</div>
+      <div><span class="gift">🎂 実は今日、誕生日です</span></div>
+    </div>
+    <div class="deco" style="left:70px;top:60px">🎄</div>
+    <div class="deco" style="right:80px;top:60px">⭐</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <div class="col">
+      <div class="kicker">2 月</div>
+      <h2>ターミナル修行、はじめました</h2>
+      <div class="lead">マウスを使わず、<br>なるべく全部をコマンドで。</div>
+      <div><span class="tag">最初はちんぷんかんぷん</span></div>
+    </div>
+    <div class="deco" style="right:120px;bottom:90px;font-size:200px">⌨️</div>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide">
+    <div class="col center">
+      <div class="kicker">3 月</div>
+      <h1>Claude Code に出会う</h1>
+      <div class="lead">ここから、ものづくりのペースが<br>一気に変わりました</div>
+    </div>
+    <div class="deco" style="left:90px;bottom:80px">🎁</div>
+    <div class="deco" style="right:90px;bottom:80px">🎁</div>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <div class="row">
+      <div class="col">
+        <div class="kicker">数字で見る 1 年</div>
+        <h2>My 2026</h2>
+        <div class="lead">GitHub の草（年間の活動）<br><b style="color:var(--gold);font-size:72px">13,077</b></div>
+        <div><span class="tag">上位 0.5%</span> <span class="tag">God Mode</span></div>
+      </div>
+      <img class="pic tall" src="img/git-wrapped.png" alt="git-wrapped の 2026 年のまとめ">
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <div class="col center">
+      <div class="kicker">いちばんコミットした日（2026-10-12）</div>
+      <div class="big">657</div>
+      <div class="lead">1 日で 657 コミット</div>
+    </div>
+    <div class="deco" style="left:90px;top:70px">❄️</div>
+    <div class="deco" style="right:90px;top:70px">❄️</div>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <div class="col">
+      <div class="kicker">作ったもの ①</div>
+      <h2>めぐる君</h2>
+      <div class="lead">感染対策のラウンドを<br>助けるアプリ</div>
+      <div><span class="tag">自分の現場の困りごとを、自分の手で</span></div>
+    </div>
+    <div class="deco" style="right:140px;top:50%;transform:translateY(-50%);font-size:240px">🏥</div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <div class="col">
+      <div class="kicker">作ったもの ②</div>
+      <h2>地獄のICT</h2>
+      <div class="lead">医療従事者向けの、<br>ゲーム型の AI 研修</div>
+      <div><span class="tag">チームで競うレース形式</span></div>
+    </div>
+    <div class="deco" style="right:140px;top:50%;transform:translateY(-50%);font-size:240px">🔥</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <div class="row">
+      <div class="col">
+        <div class="kicker">作ったもの ③</div>
+        <h2>AI だけで<br>動く会社</h2>
+        <div class="lead">部門の AI と司令塔の AI。<br>RPG のギルドの画面で眺める</div>
+      </div>
+      <img class="pic" src="img/ai-guild.jpg" alt="AI のロボットたちがギルドで働く絵">
+    </div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <div class="row">
+      <div class="col">
+        <div class="kicker">書く・広げる</div>
+        <h2>本と<br>AIドヤナイト</h2>
+        <div class="lead">📚 名言シリーズを Kindle 本に<br>　（年内に出版予定）<br>🍺 ノンプロ研で AIドヤナイト</div>
+      </div>
+      <img class="pic" src="img/award-and-book.jpg" alt="本を手に笑う男性の絵">
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <div class="col center">
+      <div class="kicker">そして</div>
+      <h1>北九州 DX 大賞<br>優秀賞 🏆</h1>
+      <div class="lead">来年は、もっと多くの現場へ。</div>
+      <div><span class="gift">🎂 誕生日の今日から、次の 1 年</span></div>
+    </div>
+    <div class="deco" style="left:70px;top:60px">🎄</div>
+    <div class="deco" style="right:80px;top:60px">🎅</div>
+  </section>
+
+</div>
+<div id="hint">→ / Space / クリック: 次　← : 前　F: 全画面</div>
+<script>
+  const slides = [...document.querySelectorAll('.slide')];
+  let cur = 0;
+  slides.forEach((s, i) => {
+    const n = document.createElement('div');
+    n.className = 'num';
+    n.textContent = `${i + 1} / ${slides.length}`;
+    s.appendChild(n);
+    for (let k = 0; k < 18; k++) {
+      const f = document.createElement('div');
+      f.className = 'flake';
+      f.textContent = '❄';
+      f.style.left = Math.random() * 100 + '%';
+      f.style.fontSize = 14 + Math.random() * 22 + 'px';
+      f.style.animationDuration = 8 + Math.random() * 10 + 's';
+      f.style.animationDelay = -Math.random() * 18 + 's';
+      s.appendChild(f);
+    }
+  });
+  function show(i) {
+    cur = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, k) => s.classList.toggle('active', k === cur));
+    location.hash = String(cur + 1);
+  }
+  function fit() {
+    const sc = Math.min(innerWidth / 1600, innerHeight / 900);
+    document.getElementById('stage').style.transform = `translate(-50%, -50%) scale(${sc})`;
+  }
+  addEventListener('resize', fit);
+  addEventListener('keydown', e => {
+    if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); show(cur + 1); }
+    else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); show(cur - 1); }
+    else if (e.key === 'Home') show(0);
+    else if (e.key === 'End') show(slides.length - 1);
+    else if (e.key === 'f' || e.key === 'F') {
+      if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen();
+    }
+  });
+  addEventListener('click', () => show(cur + 1));
+  fit();
+  show((parseInt(location.hash.slice(1), 10) || 1) - 1);
+</script>
+</body>
+</html>
